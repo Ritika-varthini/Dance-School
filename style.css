@@ -1,0 +1,355 @@
+/* Graceful Steps Academy - CSS-only responsive styling */
+
+:root{
+  --bg0:#070A12;
+  --bg1:#0B1630;
+  --card: rgba(255,255,255,.06);
+  --card2: rgba(255,255,255,.085);
+  --text:#EAF2FF;
+  --muted: rgba(234,242,255,.78);
+  --muted2: rgba(234,242,255,.6);
+  --primary:#7C5CFF;
+  --primary2:#3DD6D0;
+  --danger:#FF4D6D;
+  --border: rgba(255,255,255,.14);
+  --shadow: 0 18px 55px rgba(0,0,0,.45);
+  --shadow2: 0 10px 30px rgba(0,0,0,.32);
+  --radius: 18px;
+  --radius2: 14px;
+  --ring: 0 0 0 4px rgba(124,92,255,.22);
+  --max: 1120px;
+}
+
+*{ box-sizing:border-box; }
+html{ scroll-behavior:smooth; }
+
+body{
+  margin:0;
+  font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, "Apple Color Emoji","Segoe UI Emoji";
+  color:var(--text);
+  background:
+    radial-gradient(1200px 600px at 15% 5%, rgba(124,92,255,.28), transparent 55%),
+    radial-gradient(900px 520px at 85% 10%, rgba(61,214,208,.22), transparent 55%),
+    radial-gradient(800px 500px at 60% 90%, rgba(124,92,255,.15), transparent 60%),
+    linear-gradient(180deg, var(--bg0), var(--bg1));
+}
+
+/* Keep the existing HTML structure (uses <center>) but make it layout-friendly */
+center{
+  display:block;
+  width:100%;
+  max-width:var(--max);
+  margin:0 auto;
+  padding: 28px 16px 60px;
+}
+
+/* Global typography */
+h1, h2, h3{
+  margin: 18px 0 10px;
+  letter-spacing: -0.02em;
+  line-height: 1.15;
+}
+
+h1{ font-size: clamp(1.45rem, 2.2vw, 2.2rem); }
+h2{ font-size: clamp(1.1rem, 1.6vw, 1.55rem); }
+h3{ font-size: clamp(1rem, 1.3vw, 1.25rem); }
+
+p{ margin: 10px 0; color:var(--muted); line-height:1.7; }
+
+hr{
+  border:0;
+  height:1px;
+  background: linear-gradient(90deg, transparent, rgba(255,255,255,.18), transparent);
+  margin: 22px 0;
+}
+
+/* Navigation links + buttons (HTML contains anchors and buttons at the top) */
+a{
+  color: rgba(234,242,255,.92);
+  text-decoration:none;
+  transition: color .2s ease, transform .2s ease;
+}
+
+a:hover{ color: #fff; }
+
+a:focus-visible{ outline:none; box-shadow: var(--ring); border-radius: 10px; }
+
+/* Style specific button elements (HTML uses <button onclick=...>) */
+button,
+input[type="submit"],
+input[type="reset"],
+input[type="button"],
+select,
+input[type="text"],
+input[type="email"],
+input[type="password"],
+input[type="tel"],
+input[type="date"],
+textarea{
+  font: inherit;
+}
+
+button{
+  appearance:none;
+  border:1px solid rgba(255,255,255,.18);
+  background: rgba(255,255,255,.06);
+  color: var(--text);
+  padding: 12px 16px;
+  border-radius: 999px;
+  cursor:pointer;
+  box-shadow: 0 10px 24px rgba(0,0,0,.18);
+  transition: transform .18s ease, background .18s ease, border-color .18s ease, box-shadow .18s ease;
+}
+
+button:hover{
+  transform: translateY(-1px);
+  background: rgba(124,92,255,.18);
+  border-color: rgba(124,92,255,.55);
+  box-shadow: 0 14px 30px rgba(0,0,0,.25);
+}
+
+button:active{ transform: translateY(0px); }
+button:focus-visible{ outline:none; box-shadow: var(--ring); }
+
+/* Generic interactive controls inside forms */
+form{
+  margin: 16px auto;
+  width:100%;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="password"],
+input[type="tel"],
+input[type="date"],
+textarea,
+select{
+  width: 100%;
+  border: 1px solid rgba(255,255,255,.16);
+  background: rgba(255,255,255,.05);
+  color: var(--text);
+  border-radius: 12px;
+  padding: 12px 12px;
+  transition: border-color .18s ease, box-shadow .18s ease, transform .18s ease, background .18s ease;
+}
+
+textarea{ resize: vertical; min-height: 120px; }
+
+label{
+  display:inline-block;
+  margin: 10px 0 6px;
+  color: rgba(234,242,255,.86);
+  font-weight: 650;
+  letter-spacing: .01em;
+}
+
+select{
+  padding-right: 34px;
+}
+
+input::placeholder,
+textarea::placeholder{
+  color: rgba(234,242,255,.45);
+}
+
+input:focus,
+textarea:focus,
+select:focus{
+  outline:none;
+  border-color: rgba(124,92,255,.62);
+  box-shadow: var(--ring);
+  background: rgba(124,92,255,.08);
+}
+
+input:invalid[required]:not(:focus){
+  border-color: rgba(255,77,109,.62);
+  box-shadow: 0 0 0 4px rgba(255,77,109,.16);
+}
+
+input[type="checkbox"],
+input[type="radio"]{
+  width:auto;
+  transform: translateY(1px);
+  margin-right: 8px;
+  accent-color: var(--primary);
+}
+
+input[type="submit"],
+input[type="reset"],
+input[type="button"]{
+  width: auto;
+  border-radius: 999px;
+  padding: 12px 16px;
+  border: 1px solid rgba(255,255,255,.18);
+  background: rgba(124,92,255,.18);
+  color: var(--text);
+  cursor:pointer;
+  transition: transform .18s ease, background .18s ease, border-color .18s ease, box-shadow .18s ease;
+  box-shadow: 0 12px 30px rgba(0,0,0,.22);
+}
+
+input[type="reset"]{
+  background: rgba(255,255,255,.05);
+}
+
+input[type="submit"]:hover,
+input[type="reset"]:hover{
+  transform: translateY(-1px);
+  border-color: rgba(124,92,255,.55);
+  box-shadow: 0 16px 38px rgba(0,0,0,.26);
+}
+
+input[type="submit"]:focus-visible,
+input[type="reset"]:focus-visible,
+button:focus-visible{
+  outline:none;
+  box-shadow: var(--ring);
+}
+
+/* Tables */
+table{
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+  margin: 16px 0;
+  background: rgba(255,255,255,.04);
+  border: 1px solid rgba(255,255,255,.14);
+  border-radius: var(--radius);
+  overflow:hidden;
+}
+
+table[border],
+table[border="1"]{
+  border: 1px solid rgba(255,255,255,.14);
+}
+
+th, td{
+  padding: 12px 12px;
+  border-bottom: 1px solid rgba(255,255,255,.10);
+  vertical-align: top;
+  text-align:left;
+}
+
+th{
+  background: rgba(124,92,255,.14);
+  color: #F0F4FF;
+  font-weight: 700;
+}
+
+tr:last-child td{ border-bottom:0; }
+
+/* Centered layout in HTML: keep center but improve table text */
+center table th,
+center table td{
+  text-align:left;
+}
+
+/* Images */
+img{
+  width: 100%;
+  max-width: 720px;
+  height: auto;
+  border-radius: 16px;
+  border: 1px solid rgba(255,255,255,.14);
+  box-shadow: var(--shadow2);
+  margin: 14px 0;
+  transition: transform .25s ease, filter .25s ease;
+}
+
+img:hover{
+  transform: translateY(-2px);
+  filter: saturate(1.05);
+}
+
+/* Gallery is multiple images; use a grid without changing HTML */
+center img{ display:block; }
+
+@supports (display:grid){
+  /* Arrange consecutive images into grid when possible */
+  center > img{ grid-template-columns: 1fr; }
+}
+
+/* Lists */
+ul{
+  margin: 10px 0 4px 20px;
+  padding: 0;
+  color: var(--muted);
+  line-height: 1.7;
+}
+
+li{ margin: 6px 0; }
+
+/* Details/FAQ */
+details{
+  background: rgba(255,255,255,.04);
+  border: 1px solid rgba(255,255,255,.12);
+  border-radius: var(--radius2);
+  padding: 10px 12px;
+  margin: 10px 0;
+  box-shadow: 0 10px 26px rgba(0,0,0,.16);
+  transition: transform .18s ease, border-color .18s ease, background .18s ease;
+}
+
+details:hover{
+  transform: translateY(-1px);
+  border-color: rgba(124,92,255,.45);
+  background: rgba(124,92,255,.08);
+}
+
+details > summary{
+  cursor:pointer;
+  list-style:none;
+  font-weight: 750;
+  color: rgba(240,244,255,.95);
+}
+
+details > summary::-webkit-details-marker{ display:none; }
+
+/* Decorative caret */
+details > summary::after{
+  content: "\25BC";
+  float: right;
+  color: rgba(234,242,255,.7);
+  transition: transform .2s ease;
+}
+
+details[open] > summary::after{ transform: rotate(180deg); }
+
+/* Improved layout for block groups separated by HR */
+hr + h2,
+hr + h1,
+hr + h3{
+  margin-top: 6px;
+}
+
+/* Responsive improvements */
+@media (min-width: 680px){
+  center{ padding: 34px 22px 70px; }
+  img{ max-width: 860px; }
+}
+
+@media (min-width: 900px){
+  center{ padding-left: 26px; padding-right: 26px; }
+  table{ font-size: .98rem; }
+}
+
+/* Make wide images in gallery behave nicely */
+@media (max-width: 520px){
+  th, td{ padding: 10px 10px; }
+  table{ border-radius: 14px; }
+}
+
+/* Smooth subtle float-in */
+@keyframes fadeUp{
+  from{ opacity:0; transform: translateY(10px); }
+  to{ opacity:1; transform: translateY(0); }
+}
+
+center > *{
+  animation: fadeUp .6s ease both;
+}
+
+@media (prefers-reduced-motion: reduce){
+  *{ animation: none !important; transition: none !important; scroll-behavior:auto !important; }
+}
+

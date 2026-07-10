@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Login | Love of Dance Academy</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <script>
+      tailwind.config = { theme: { extend: { fontFamily: { heading: ['"Playfair Display"', 'serif'], body: ['Inter', 'sans-serif'] }, colors: { berry: { 500: '#be185d', 600: '#9d174d', 700: '#831843' } } } } };
+    </script>
+  </head>
+  <body class="bg-[linear-gradient(180deg,_#fffafc_0%,_#fdf2f8_45%,_#ffffff_100%)] text-slate-800">
+    <header class="border-b border-slate-200 bg-white/80 backdrop-blur">
+      <div class="mx-auto flex max-w-7xl items-center justify-between px-4 py-4 sm:px-6 lg:px-8">
+        <a href="index.html" class="text-lg font-semibold text-slate-900">Love of Dance Academy</a>
+        <nav class="flex gap-4 text-sm font-semibold text-slate-700">
+          <a href="index.html" class="hover:text-berry-600">Home</a>
+          <a href="about.html" class="hover:text-berry-600">About</a>
+          <a href="session.html" class="hover:text-berry-600">Sessions</a>
+          <a href="contact.html" class="hover:text-berry-600">Contact</a>
+          <a href="signup.html" class="rounded-full bg-berry-600 px-4 py-2 text-white transition hover:bg-berry-700">Sign Up</a>
+        </nav>
+      </div>
+    </header>
+    <main class="flex min-h-screen items-center justify-center px-4 py-16 sm:px-6 lg:px-8">
+      <div class="w-full max-w-5xl overflow-hidden rounded-[2rem] border border-slate-200 bg-white shadow-soft lg:grid lg:grid-cols-[0.95fr_1.05fr]">
+        <div class="bg-gradient-to-br from-berry-600 to-rose-500 p-8 text-white sm:p-10">
+          <p class="text-sm font-semibold uppercase tracking-[0.3em] text-rose-100">Welcome back</p>
+          <h1 class="mt-4 font-heading text-3xl font-semibold sm:text-4xl">Log in to your dance account.</h1>
+          <p class="mt-4 text-base leading-7 text-rose-50">Access class schedules, manage bookings, and stay connected with the studio.</p>
+        </div>
+        <div class="p-8 sm:p-10">
+          <form class="space-y-4" action="index.html">
+            <input class="w-full rounded-2xl border border-slate-200 px-4 py-3" type="email" placeholder="Email address" required />
+            <input class="w-full rounded-2xl border border-slate-200 px-4 py-3" type="password" placeholder="Password" required />
+            <button class="w-full rounded-full bg-berry-600 px-5 py-3 text-sm font-semibold text-white transition hover:bg-berry-700" type="submit">Log in</button>
+          </form>
+          <p class="mt-4 text-sm text-slate-600"><a href="signup.html" class="font-semibold text-berry-600">Create an account</a> or continue exploring the studio.</p>
+        </div>
+      </div>
+    </main>
+  </body>
+</html>

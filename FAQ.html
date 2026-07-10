@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>FAQ | Love of Dance Academy</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <script>
+      tailwind.config = { theme: { extend: { fontFamily: { heading: ['"Playfair Display"', 'serif'], body: ['Inter', 'sans-serif'] }, colors: { berry: { 500: '#be185d', 600: '#9d174d', 700: '#831843' } } } } };
+    </script>
+    <style>
+      body { font-family: Inter, sans-serif; }
+      .nav-link::after { content: ''; position: absolute; left: 0; bottom: -3px; width: 0; height: 2px; background: #be185d; transition: width 0.25s ease; }
+      .nav-link:hover::after, .nav-link.active::after { width: 100%; }
+      .faq-answer { max-height: 0; overflow: hidden; transition: max-height 0.3s ease; }
+      .faq-answer.open { max-height: 220px; }
+    </style>
+  </head>
+  <body class="bg-[linear-gradient(180deg,_#fffafc_0%,_#fdf2f8_45%,_#ffffff_100%)] text-slate-800">
+    <header class="sticky top-0 z-50 border-b border-white/70 bg-white/90 backdrop-blur-xl">
+      <div class="mx-auto flex max-w-7xl items-center justify-between px-4 py-4 sm:px-6 lg:px-8">
+        <a href="index.html" class="flex items-center gap-3">
+          <span class="flex h-12 w-12 items-center justify-center rounded-2xl bg-berry-600 text-lg font-semibold text-white">LO</span>
+          <div>
+            <p class="text-lg font-semibold text-slate-900">Love of Dance</p>
+            <p class="text-xs uppercase tracking-[0.35em] text-berry-600">Academy</p>
+          </div>
+        </a>
+        <nav class="hidden items-center gap-7 text-sm font-semibold text-slate-700 lg:flex">
+          <a href="index.html" class="nav-link relative">Home</a>
+          <a href="about.html" class="nav-link relative">About</a>
+          <a href="session.html" class="nav-link relative">Sessions</a>
+          <a href="staff.html" class="nav-link relative">Staff</a>
+          <a href="contact.html" class="nav-link relative">Contact</a>
+          <a href="FAQ.html" class="nav-link relative active">FAQ</a>
+        </nav>
+        <div class="hidden items-center gap-3 lg:flex">
+          <a href="login.html" class="rounded-full border border-slate-300 px-4 py-2 text-sm font-semibold text-slate-700 transition duration-300 hover:border-berry-400 hover:text-berry-700">Login</a>
+          <a href="signup.html" class="rounded-full bg-berry-600 px-5 py-2 text-sm font-semibold text-white transition duration-300 hover:bg-berry-700">Sign Up</a>
+        </div>
+        <button id="mobileToggle" class="inline-flex h-11 w-11 items-center justify-center rounded-full border border-slate-200 bg-white text-slate-800 lg:hidden" aria-label="Toggle menu">
+          <svg class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M4 7h16M4 12h16M4 17h16" /></svg>
+        </button>
+      </div>
+      <div id="mobileMenu" class="hidden border-t border-slate-200 bg-white/95 px-4 py-5 lg:hidden">
+        <div class="mx-auto flex max-w-7xl flex-col gap-2">
+          <a href="index.html" class="rounded-2xl px-3 py-2 text-sm font-semibold text-slate-800 hover:bg-rose-50">Home</a>
+          <a href="about.html" class="rounded-2xl px-3 py-2 text-sm font-semibold text-slate-800 hover:bg-rose-50">About</a>
+          <a href="session.html" class="rounded-2xl px-3 py-2 text-sm font-semibold text-slate-800 hover:bg-rose-50">Sessions</a>
+          <a href="staff.html" class="rounded-2xl px-3 py-2 text-sm font-semibold text-slate-800 hover:bg-rose-50">Staff</a>
+          <a href="contact.html" class="rounded-2xl px-3 py-2 text-sm font-semibold text-slate-800 hover:bg-rose-50">Contact</a>
+          <a href="FAQ.html" class="rounded-2xl px-3 py-2 text-sm font-semibold text-slate-800 hover:bg-rose-50">FAQ</a>
+        </div>
+      </div>
+    </header>
+
+    <main class="px-4 py-16 sm:px-6 lg:px-8 lg:py-24">
+      <section class="mx-auto max-w-7xl rounded-[2rem] border border-slate-200 bg-white p-8 shadow-soft sm:p-10 lg:p-14">
+        <div class="text-center">
+          <p class="text-sm font-semibold uppercase tracking-[0.3em] text-berry-600">Frequently asked questions</p>
+          <h1 class="mt-3 font-heading text-4xl font-semibold text-slate-900 sm:text-5xl">Everything you need before joining us.</h1>
+        </div>
+
+        <div class="mt-10 space-y-4">
+          <article class="rounded-[1.25rem] border border-slate-200 p-5">
+            <button class="faq-toggle flex w-full items-center justify-between text-left text-base font-semibold text-slate-900" data-target="faq1">What ages do you accept?<span class="text-xl text-berry-600">+</span></button>
+            <div id="faq1" class="faq-answer mt-3 text-sm leading-7 text-slate-600">We welcome children, teens, and adults, with classes tailored for each age group.</div>
+          </article>
+          <article class="rounded-[1.25rem] border border-slate-200 p-5">
+            <button class="faq-toggle flex w-full items-center justify-between text-left text-base font-semibold text-slate-900" data-target="faq2">Do I need previous dance experience?<span class="text-xl text-berry-600">+</span></button>
+            <div id="faq2" class="faq-answer mt-3 text-sm leading-7 text-slate-600">No. We offer beginner-friendly classes as well as advanced options for experienced dancers.</div>
+          </article>
+          <article class="rounded-[1.25rem] border border-slate-200 p-5">
+            <button class="faq-toggle flex w-full items-center justify-between text-left text-base font-semibold text-slate-900" data-target="faq3">What styles do you teach?<span class="text-xl text-berry-600">+</span></button>
+            <div id="faq3" class="faq-answer mt-3 text-sm leading-7 text-slate-600">We offer ballet, hip hop, contemporary, latin, sokkie, stretching, and wedding-couple choreography.</div>
+          </article>
+          <article class="rounded-[1.25rem] border border-slate-200 p-5">
+            <button class="faq-toggle flex w-full items-center justify-between text-left text-base font-semibold text-slate-900" data-target="faq4">Can I attend a trial class?<span class="text-xl text-berry-600">+</span></button>
+            <div id="faq4" class="faq-answer mt-3 text-sm leading-7 text-slate-600">Yes, we welcome trial classes so you can discover the right fit before committing.</div>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer class="border-t border-slate-200 bg-slate-900 px-4 py-12 text-slate-300 sm:px-6 lg:px-8">
+      <div class="mx-auto flex max-w-7xl flex-col gap-6 text-sm sm:flex-row sm:items-center sm:justify-between">
+        <p>© 2026 Love of Dance Academy. All rights reserved.</p>
+        <div class="flex gap-4">
+          <a href="index.html" class="hover:text-white">Home</a>
+          <a href="contact.html" class="hover:text-white">Contact</a>
+          <a href="session.html" class="hover:text-white">Sessions</a>
+        </div>
+      </div>
+    </footer>
+
+    <script>
+      const toggle = document.getElementById('mobileToggle');
+      const menu = document.getElementById('mobileMenu');
+      toggle?.addEventListener('click', () => menu.classList.toggle('hidden'));
+
+      document.querySelectorAll('.faq-toggle').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const panel = document.getElementById(btn.dataset.target);
+          panel.classList.toggle('open');
+        });
+      });
+    </script>
+  </body>
+</html>

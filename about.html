@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>About Us | Love of Dance Academy</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              heading: ['"Playfair Display"', 'serif'],
+              body: ['Inter', 'sans-serif'],
+            },
+            colors: {
+              berry: {
+                500: '#be185d',
+                600: '#9d174d',
+                700: '#831843',
+              },
+            },
+          },
+        },
+      };
+    </script>
+    <style>
+      body { font-family: Inter, sans-serif; }
+      .nav-link::after { content: ''; position: absolute; left: 0; bottom: -3px; width: 0; height: 2px; background: #be185d; transition: width 0.25s ease; }
+      .nav-link:hover::after, .nav-link.active::after { width: 100%; }
+    </style>
+  </head>
+  <body class="bg-[radial-gradient(circle_at_top,_rgba(255,180,210,0.2),_transparent_30%),linear-gradient(180deg,_#fffafc_0%,_#fdf2f8_45%,_#ffffff_100%)] text-slate-800">
+    <header class="sticky top-0 z-50 border-b border-white/70 bg-white/90 backdrop-blur-xl">
+      <div class="mx-auto flex max-w-7xl items-center justify-between px-4 py-4 sm:px-6 lg:px-8">
+        <a href="index.html" class="flex items-center gap-3">
+          <span class="flex h-12 w-12 items-center justify-center rounded-2xl bg-berry-600 text-lg font-semibold text-white">LO</span>
+          <div>
+            <p class="text-lg font-semibold text-slate-900">Love of Dance</p>
+            <p class="text-xs uppercase tracking-[0.35em] text-berry-600">Academy</p>
+          </div>
+        </a>
+        <nav class="hidden items-center gap-7 text-sm font-semibold text-slate-700 lg:flex">
+          <a href="index.html" class="nav-link relative">Home</a>
+          <a href="about.html" class="nav-link relative active">About</a>
+          <a href="session.html" class="nav-link relative">Sessions</a>
+          <a href="staff.html" class="nav-link relative">Staff</a>
+          <a href="contact.html" class="nav-link relative">Contact</a>
+          <a href="FAQ.html" class="nav-link relative">FAQ</a>
+        </nav>
+        <div class="hidden items-center gap-3 lg:flex">
+          <a href="login.html" class="rounded-full border border-slate-300 px-4 py-2 text-sm font-semibold text-slate-700 transition duration-300 hover:border-berry-400 hover:text-berry-700">Login</a>
+          <a href="signup.html" class="rounded-full bg-berry-600 px-5 py-2 text-sm font-semibold text-white transition duration-300 hover:bg-berry-700">Sign Up</a>
+        </div>
+        <button id="mobileToggle" class="inline-flex h-11 w-11 items-center justify-center rounded-full border border-slate-200 bg-white text-slate-800 lg:hidden" aria-label="Toggle menu">
+          <svg class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M4 7h16M4 12h16M4 17h16" /></svg>
+        </button>
+      </div>
+      <div id="mobileMenu" class="hidden border-t border-slate-200 bg-white/95 px-4 py-5 lg:hidden">
+        <div class="mx-auto flex max-w-7xl flex-col gap-2">
+          <a href="index.html" class="rounded-2xl px-3 py-2 text-sm font-semibold text-slate-800 hover:bg-rose-50">Home</a>
+          <a href="about.html" class="rounded-2xl px-3 py-2 text-sm font-semibold text-slate-800 hover:bg-rose-50">About</a>
+          <a href="session.html" class="rounded-2xl px-3 py-2 text-sm font-semibold text-slate-800 hover:bg-rose-50">Sessions</a>
+          <a href="staff.html" class="rounded-2xl px-3 py-2 text-sm font-semibold text-slate-800 hover:bg-rose-50">Staff</a>
+          <a href="contact.html" class="rounded-2xl px-3 py-2 text-sm font-semibold text-slate-800 hover:bg-rose-50">Contact</a>
+          <a href="FAQ.html" class="rounded-2xl px-3 py-2 text-sm font-semibold text-slate-800 hover:bg-rose-50">FAQ</a>
+        </div>
+      </div>
+    </header>
+
+    <main class="px-4 py-16 sm:px-6 lg:px-8 lg:py-24">
+      <section class="mx-auto grid max-w-7xl gap-8 rounded-[2rem] border border-rose-100 bg-white/80 p-8 shadow-soft lg:grid-cols-[1.1fr_0.9fr] lg:p-14">
+        <div>
+          <p class="text-sm font-semibold uppercase tracking-[0.3em] text-berry-600">About LODA</p>
+          <h1 class="mt-4 font-heading text-4xl font-semibold text-slate-900 sm:text-5xl">A dance studio built on artistry, care, and confidence.</h1>
+          <p class="mt-6 text-lg leading-8 text-slate-600">Since 2008, Love of Dance Academy has welcomed students of all ages and abilities to explore movement, refine technique, and grow in a warm, encouraging community.</p>
+          <div class="mt-8 flex flex-wrap gap-3">
+            <a href="session.html" class="rounded-full bg-berry-600 px-5 py-3 text-sm font-semibold text-white transition hover:bg-berry-700">Explore Classes</a>
+            <a href="contact.html" class="rounded-full border border-slate-300 px-5 py-3 text-sm font-semibold text-slate-700 transition hover:border-berry-400 hover:text-berry-700">Book a Visit</a>
+          </div>
+        </div>
+        <div class="overflow-hidden rounded-[1.5rem] border border-slate-200">
+          <img src="https://images.unsplash.com/photo-1516280440614-37939bbacd81?auto=format&fit=crop&w=900&q=80" alt="Dancers on stage" class="h-full w-full object-cover" />
+        </div>
+      </section>
+
+      <section class="mx-auto mt-12 grid max-w-7xl gap-6 md:grid-cols-3">
+        <article class="rounded-[1.5rem] border border-slate-200 bg-white p-8 shadow-sm">
+          <h2 class="text-xl font-semibold text-slate-900">Our Mission</h2>
+          <p class="mt-3 text-sm leading-7 text-slate-600">To inspire every student through dance by offering professional training, a welcoming environment, and meaningful performance opportunities.</p>
+        </article>
+        <article class="rounded-[1.5rem] border border-slate-200 bg-white p-8 shadow-sm">
+          <h2 class="text-xl font-semibold text-slate-900">Our Vision</h2>
+          <p class="mt-3 text-sm leading-7 text-slate-600">To become a leading academy where artistry, discipline, and joy are celebrated in every class and every milestone.</p>
+        </article>
+        <article class="rounded-[1.5rem] border border-slate-200 bg-white p-8 shadow-sm">
+          <h2 class="text-xl font-semibold text-slate-900">Our Promise</h2>
+          <p class="mt-3 text-sm leading-7 text-slate-600">Every dancer is encouraged to learn, perform, and grow with confidence, support, and care from our teachers.</p>
+        </article>
+      </section>
+
+      <section class="mx-auto mt-12 max-w-7xl rounded-[2rem] border border-slate-200 bg-white p-8 shadow-soft sm:p-10 lg:p-14">
+        <div class="grid gap-8 lg:grid-cols-[0.9fr_1.1fr]">
+          <div>
+            <p class="text-sm font-semibold uppercase tracking-[0.3em] text-berry-600">Why Families Choose Us</p>
+            <h2 class="mt-3 font-heading text-3xl font-semibold text-slate-900 sm:text-4xl">Excellence in training, warmth in community.</h2>
+          </div>
+          <div class="grid gap-4 sm:grid-cols-2">
+            <div class="rounded-[1.25rem] border border-slate-200 bg-rose-50 p-6">
+              <p class="text-3xl font-semibold text-berry-600">2,400+</p>
+              <p class="mt-2 text-sm text-slate-600">Students trained across our programs</p>
+            </div>
+            <div class="rounded-[1.25rem] border border-slate-200 bg-rose-50 p-6">
+              <p class="text-3xl font-semibold text-berry-600">15+</p>
+              <p class="mt-2 text-sm text-slate-600">Experienced teachers and choreographers</p>
+            </div>
+            <div class="rounded-[1.25rem] border border-slate-200 bg-rose-50 p-6">
+              <p class="text-3xl font-semibold text-berry-600">98%</p>
+              <p class="mt-2 text-sm text-slate-600">Positive student satisfaction rate</p>
+            </div>
+            <div class="rounded-[1.25rem] border border-slate-200 bg-rose-50 p-6">
+              <p class="text-3xl font-semibold text-berry-600">7 Days</p>
+              <p class="mt-2 text-sm text-slate-600">Flexible scheduling for busy families</p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="border-t border-slate-200 bg-slate-900 px-4 py-12 text-slate-300 sm:px-6 lg:px-8">
+      <div class="mx-auto flex max-w-7xl flex-col gap-6 text-sm sm:flex-row sm:items-center sm:justify-between">
+        <p>© 2026 Love of Dance Academy. All rights reserved.</p>
+        <div class="flex gap-4">
+          <a href="index.html" class="hover:text-white">Home</a>
+          <a href="session.html" class="hover:text-white">Sessions</a>
+          <a href="contact.html" class="hover:text-white">Contact</a>
+        </div>
+      </div>
+    </footer>
+
+    <script>
+      const toggle = document.getElementById('mobileToggle');
+      const menu = document.getElementById('mobileMenu');
+      toggle?.addEventListener('click', () => menu.classList.toggle('hidden'));
+    </script>
+  </body>
+</html>

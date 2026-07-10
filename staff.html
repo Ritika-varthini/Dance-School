@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Staff | Love of Dance Academy</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <script>
+      tailwind.config = { theme: { extend: { fontFamily: { heading: ['"Playfair Display"', 'serif'], body: ['Inter', 'sans-serif'] }, colors: { berry: { 500: '#be185d', 600: '#9d174d', 700: '#831843' } } } } };
+    </script>
+    <style>
+      body { font-family: Inter, sans-serif; }
+      .nav-link::after { content: ''; position: absolute; left: 0; bottom: -3px; width: 0; height: 2px; background: #be185d; transition: width 0.25s ease; }
+      .nav-link:hover::after, .nav-link.active::after { width: 100%; }
+      .bio-panel { max-height: 0; overflow: hidden; transition: max-height 0.3s ease; }
+      .bio-panel.open { max-height: 200px; }
+    </style>
+  </head>
+  <body class="bg-[linear-gradient(180deg,_#fffafc_0%,_#fdf2f8_45%,_#ffffff_100%)] text-slate-800">
+    <header class="sticky top-0 z-50 border-b border-white/70 bg-white/90 backdrop-blur-xl">
+      <div class="mx-auto flex max-w-7xl items-center justify-between px-4 py-4 sm:px-6 lg:px-8">
+        <a href="index.html" class="flex items-center gap-3">
+          <span class="flex h-12 w-12 items-center justify-center rounded-2xl bg-berry-600 text-lg font-semibold text-white">LO</span>
+          <div>
+            <p class="text-lg font-semibold text-slate-900">Love of Dance</p>
+            <p class="text-xs uppercase tracking-[0.35em] text-berry-600">Academy</p>
+          </div>
+        </a>
+        <nav class="hidden items-center gap-7 text-sm font-semibold text-slate-700 lg:flex">
+          <a href="index.html" class="nav-link relative">Home</a>
+          <a href="about.html" class="nav-link relative">About</a>
+          <a href="session.html" class="nav-link relative">Sessions</a>
+          <a href="staff.html" class="nav-link relative active">Staff</a>
+          <a href="contact.html" class="nav-link relative">Contact</a>
+          <a href="FAQ.html" class="nav-link relative">FAQ</a>
+        </nav>
+        <div class="hidden items-center gap-3 lg:flex">
+          <a href="login.html" class="rounded-full border border-slate-300 px-4 py-2 text-sm font-semibold text-slate-700 transition duration-300 hover:border-berry-400 hover:text-berry-700">Login</a>
+          <a href="signup.html" class="rounded-full bg-berry-600 px-5 py-2 text-sm font-semibold text-white transition duration-300 hover:bg-berry-700">Sign Up</a>
+        </div>
+        <button id="mobileToggle" class="inline-flex h-11 w-11 items-center justify-center rounded-full border border-slate-200 bg-white text-slate-800 lg:hidden" aria-label="Toggle menu">
+          <svg class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M4 7h16M4 12h16M4 17h16" /></svg>
+        </button>
+      </div>
+      <div id="mobileMenu" class="hidden border-t border-slate-200 bg-white/95 px-4 py-5 lg:hidden">
+        <div class="mx-auto flex max-w-7xl flex-col gap-2">
+          <a href="index.html" class="rounded-2xl px-3 py-2 text-sm font-semibold text-slate-800 hover:bg-rose-50">Home</a>
+          <a href="about.html" class="rounded-2xl px-3 py-2 text-sm font-semibold text-slate-800 hover:bg-rose-50">About</a>
+          <a href="session.html" class="rounded-2xl px-3 py-2 text-sm font-semibold text-slate-800 hover:bg-rose-50">Sessions</a>
+          <a href="staff.html" class="rounded-2xl px-3 py-2 text-sm font-semibold text-slate-800 hover:bg-rose-50">Staff</a>
+          <a href="contact.html" class="rounded-2xl px-3 py-2 text-sm font-semibold text-slate-800 hover:bg-rose-50">Contact</a>
+          <a href="FAQ.html" class="rounded-2xl px-3 py-2 text-sm font-semibold text-slate-800 hover:bg-rose-50">FAQ</a>
+        </div>
+      </div>
+    </header>
+
+    <main class="px-4 py-16 sm:px-6 lg:px-8 lg:py-24">
+      <section class="mx-auto max-w-7xl rounded-[2rem] border border-slate-200 bg-white p-8 shadow-soft sm:p-10 lg:p-14">
+        <div class="text-center">
+          <p class="text-sm font-semibold uppercase tracking-[0.3em] text-berry-600">Meet the team</p>
+          <h1 class="mt-3 font-heading text-4xl font-semibold text-slate-900 sm:text-5xl">Teachers who bring energy, precision, and heart to every class.</h1>
+        </div>
+
+        <div class="mt-10 grid gap-6 md:grid-cols-2 xl:grid-cols-4">
+          <article class="rounded-[1.5rem] border border-slate-200 bg-rose-50 p-6 shadow-sm">
+            <div class="flex h-12 w-12 items-center justify-center rounded-full bg-white text-2xl">✦</div>
+            <h2 class="mt-5 text-xl font-semibold text-slate-900">Sofia Reyes</h2>
+            <p class="mt-2 text-sm text-slate-600">Ballet & Contemporary</p>
+            <button class="toggle-bio mt-5 rounded-full border border-slate-300 px-4 py-2 text-sm font-semibold text-slate-700" data-target="bio-1">View profile</button>
+            <div id="bio-1" class="bio-panel mt-3 text-sm leading-7 text-slate-600">Sofia has 15 years of experience, Royal Academy certification, and a talent for making technique feel joyful and accessible.</div>
+          </article>
+          <article class="rounded-[1.5rem] border border-slate-200 bg-rose-50 p-6 shadow-sm">
+            <div class="flex h-12 w-12 items-center justify-center rounded-full bg-white text-2xl">✧</div>
+            <h2 class="mt-5 text-xl font-semibold text-slate-900">Marcus Chen</h2>
+            <p class="mt-2 text-sm text-slate-600">Hip Hop & Jazz</p>
+            <button class="toggle-bio mt-5 rounded-full border border-slate-300 px-4 py-2 text-sm font-semibold text-slate-700" data-target="bio-2">View profile</button>
+            <div id="bio-2" class="bio-panel mt-3 text-sm leading-7 text-slate-600">Marcus brings street-style energy, competition experience, and a dynamic teaching approach that keeps every class exciting.</div>
+          </article>
+          <article class="rounded-[1.5rem] border border-slate-200 bg-rose-50 p-6 shadow-sm">
+            <div class="flex h-12 w-12 items-center justify-center rounded-full bg-white text-2xl">✺</div>
+            <h2 class="mt-5 text-xl font-semibold text-slate-900">Amara Okonkwo</h2>
+            <p class="mt-2 text-sm text-slate-600">Ballroom & Latin</p>
+            <button class="toggle-bio mt-5 rounded-full border border-slate-300 px-4 py-2 text-sm font-semibold text-slate-700" data-target="bio-3">View profile</button>
+            <div id="bio-3" class="bio-panel mt-3 text-sm leading-7 text-slate-600">Amara has 18 years of experience and has trained dancers across the globe, with a strong focus on elegance and confidence.</div>
+          </article>
+          <article class="rounded-[1.5rem] border border-slate-200 bg-rose-50 p-6 shadow-sm">
+            <div class="flex h-12 w-12 items-center justify-center rounded-full bg-white text-2xl">✹</div>
+            <h2 class="mt-5 text-xl font-semibold text-slate-900">Priya Sharma</h2>
+            <p class="mt-2 text-sm text-slate-600">Zumba & Contemporary</p>
+            <button class="toggle-bio mt-5 rounded-full border border-slate-300 px-4 py-2 text-sm font-semibold text-slate-700" data-target="bio-4">View profile</button>
+            <div id="bio-4" class="bio-panel mt-3 text-sm leading-7 text-slate-600">Priya combines fitness, movement, and creativity to help students feel energized, confident, and inspired from the first class.</div>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer class="border-t border-slate-200 bg-slate-900 px-4 py-12 text-slate-300 sm:px-6 lg:px-8">
+      <div class="mx-auto flex max-w-7xl flex-col gap-6 text-sm sm:flex-row sm:items-center sm:justify-between">
+        <p>© 2026 Love of Dance Academy. All rights reserved.</p>
+        <div class="flex gap-4">
+          <a href="session.html" class="hover:text-white">Sessions</a>
+          <a href="contact.html" class="hover:text-white">Contact</a>
+          <a href="FAQ.html" class="hover:text-white">FAQ</a>
+        </div>
+      </div>
+    </footer>
+
+    <script>
+      const toggle = document.getElementById('mobileToggle');
+      const menu = document.getElementById('mobileMenu');
+      toggle?.addEventListener('click', () => menu.classList.toggle('hidden'));
+
+      document.querySelectorAll('.toggle-bio').forEach((button) => {
+        button.addEventListener('click', () => {
+          const panel = document.getElementById(button.dataset.target);
+          panel.classList.toggle('open');
+        });
+      });
+    </script>
+  </body>
+</html>
